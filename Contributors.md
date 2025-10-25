@@ -31,7 +31,7 @@
 - [jsdtwry](https://github.com/jsdtwry)
 - [Maha Laeeq](https://github.com/s4096770)
 - [Eric Asbury](https://github.com/Anthro-pod)
-- [Akash s kishor](https://github.com/eAK-47)
+- [Akash s kishor](https://github.com/eAK-47
 - [Tushar](https://github.com/tushaar-05)
 - [Krzysztof Sulkowski](https://github.com/krzysztofsulkowski)
 - [Elmar Chavez](https://github.com/CodingWithJiro)
@@ -2169,3 +2169,4 @@
 - [Piyali Ghosh](https://github.com/Piyali439)
 - [Bobby Kumar](https://github.com/ydvbobby)
 - [Eric Bennett](https://github.com/ebsec159)
+- Om Kumar Jha
